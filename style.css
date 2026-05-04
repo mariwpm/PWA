@@ -1,0 +1,160 @@
+:root {
+    --bg-color: #ffe4ec;
+    --container-bg: #fff0f5;
+    --text-color: #c2185b;
+    --border-color: #f8bbd0;
+    --btn-save-bg: #ec407a;
+    --btn-clear-bg: #f48fb1;
+    --btn-theme-bg: #f8bbd0;
+    --btn-add-bg: #ec407a;
+}
+
+[data-theme="dark"] {
+    --bg-color: #2a1a1f;
+    --container-bg: #3d2a30;
+    --text-color: #f8bbd0;
+    --border-color: #c2185b;
+    --btn-save-bg: #d81b60;
+    --btn-clear-bg: #ad1457;
+    --btn-theme-bg: #c2185b;
+    --btn-add-bg: #d81b60;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--bg-color);
+    padding: 20px;
+}
+
+.container {
+    background: var(--container-bg);
+    padding: 20px;
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto;
+    border-radius: 8px;
+}
+
+h1 {
+    font-size: 24px;
+    margin-bottom: 15px;
+    text-align: center;
+    color: var(--text-color);
+}
+
+.add-note {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#noteInput {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid var(--border-color);
+    background: var(--container-bg);
+    color: var(--text-color);
+    font-family: Arial, sans-serif;
+    border-radius: 4px;
+}
+
+#addBtn {
+    background: var(--btn-add-bg);
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.notes-list {
+    list-style: none;
+    margin-bottom: 20px;
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+.notes-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    margin-bottom: 8px;
+    background: var(--container-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+}
+
+.notes-list li span {
+    flex: 1;
+    color: var(--text-color);
+    word-break: break-word;
+}
+
+.delete-note {
+    background: var(--btn-clear-bg);
+    color: white;
+    padding: 5px 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+.buttons {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+#clearAllBtn {
+    background: var(--btn-clear-bg);
+    color: white;
+    flex: 1;
+    padding: 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.theme-btn {
+    background: var(--btn-theme-bg);
+    color: var(--text-color);
+    display: block;
+    margin: 0 auto;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.status-block {
+    margin-top: 20px;
+    padding-top: 15px;
+    text-align: center;
+    border-top: 1px solid var(--border-color);
+}
+
+#status {
+    margin-bottom: 10px;
+    color: var(--text-color);
+}
+
+#checkBtn {
+    background: var(--btn-save-bg);
+    color: white;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.9;
+}
